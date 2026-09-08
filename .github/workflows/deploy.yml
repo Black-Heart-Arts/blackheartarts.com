@@ -1,0 +1,59 @@
+﻿name: Deploy to Azure Callisto VM
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Setup SSH Deploy Key
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.AZURE_SSH_KEY }}
+          VM_HOST: ${{ secrets.AZURE_VM_HOST }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$VM_HOST" >> ~/.ssh/known_hosts
+
+      - name: Verify Web Assets Integrity
+        run: |
+          echo "Verifying site structure..."
+          test -f index.html || { echo "Error: index.html missing"; exit 1; }
+          test -f css/main.css || { echo "Error: css/main.css missing"; exit 1; }
+          echo "Asset verification passed."
+
+      - name: Deploy via Rsync over SSH
+        env:
+          VM_USER: ${{ secrets.AZURE_VM_USERNAME }}
+          VM_HOST: ${{ secrets.AZURE_VM_HOST }}
+          DEST_PATH: ${{ secrets.AZURE_DEPLOY_PATH }}
+        run: |
+          echo "Deploying to Callisto VM at $DEST_PATH..."
+          rsync -avz --delete \
+            --exclude '.git*' \
+            --exclude '.github*' \
+            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes" \
+            ./ "$VM_USER@$VM_HOST:$DEST_PATH"
+          echo "Sync completed successfully."
+
+      - name: Post-Deploy Health Check
+        env:
+          VM_USER: ${{ secrets.AZURE_VM_USERNAME }}
+          VM_HOST: ${{ secrets.AZURE_VM_HOST }}
+        run: |
+          ssh -i ~/.ssh/deploy_key "$VM_USER@$VM_HOST" "sudo nginx -t && sudo systemctl reload nginx"
+          echo "Nginx verified and reloaded successfully."

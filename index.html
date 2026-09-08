@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Heart Arts — Digital Art & Exploratory Media</title>
+  <meta name="description" content="Official website and curated art portfolio for Black Heart Arts.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="brand-logo">BLACK HEART <span>ARTS</span></a>
+    <nav class="nav-links">
+      <a href="#gallery" class="active">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn-primary">Inquire</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-tag">Curated Digital Collection</div>
+    <h1>Exploratory Form, Dark Aesthetics, & Digital Vision.</h1>
+    <p>A contemporary studio crafting high-concept digital art, immersive visual experiences, and exploratory media.</p>
+    <div style="display: flex; gap: 1rem;">
+      <a href="#gallery" class="btn-primary">Explore Gallery</a>
+      <a href="https://github.com/Black-Heart-Arts" class="btn-primary" style="background: transparent; border: 1px solid var(--bha-border-subtle); color: var(--bha-text-heading);" target="_blank">GitHub Studio</a>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+    <div class="section-header">
+      <h2>Featured Works</h2>
+      <p>Original digital compositions, visual experiments, and generative studies.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="card-preview">
+          <span class="card-badge">Digital Canvas</span>
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <div class="card-content">
+          <h3>Obsidian Echo</h3>
+          <p>High-contrast generative composition exploring recursive depth and shadows.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-preview">
+          <span class="card-badge">Mixed Media</span>
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <div class="card-content">
+          <h3>Crimson Horizon</h3>
+          <p>Atmospheric study combining architectural geometry with ambient radiant light.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-preview">
+          <span class="card-badge">Concept Art</span>
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <div class="card-content">
+          <h3>Vortex Reverie</h3>
+          <p>Particle simulation capturing kinetic energy in suspended dark space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" id="lightbox-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2 id="modal-title" style="font-family: var(--bha-font-display); color: var(--bha-text-heading); margin-bottom: 1rem;"></h2>
+      <p id="modal-desc" style="color: var(--bha-text-muted); margin-bottom: 1.5rem;"></p>
+      <a href="#contact" class="btn-primary" onclick="document.getElementById('lightbox-modal').classList.remove('active')">Inquire About This Piece</a>
+    </div>
+  </div>
+
+  <section class="gallery-section" id="about" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 6rem;">
+    <div class="section-header">
+      <h2>About the Studio</h2>
+      <p>Black Heart Arts is an independent digital art and creative engineering collective dedicated to original visual expression, generative design, and high-fidelity digital art curation.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; <span id="current-year">2026</span> Black Heart Arts. All rights reserved. &bull; Hosted on Azure Callisto VM</p>
+    <p style="margin-top: 0.5rem;"><a href="mailto:contact@blackheartarts.com">contact@blackheartarts.com</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
