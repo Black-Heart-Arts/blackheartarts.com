@@ -3,13 +3,18 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: hidden;
+}
 
 body {
   background-color: var(--bha-bg-primary);
   color: var(--bha-text-body);
   font-family: var(--bha-font-sans);
   line-height: 1.5;
+  max-width: 100%;
   overflow-x: hidden;
   min-height: 100vh;
   display: flex;
@@ -217,13 +222,13 @@ nav.nav-links a.active:not(.btn-primary)::after {
 
 /* Avant-Garde Editorial Heroes */
 section.hero {
-  min-height: 82vh;
+  min-height: min(76vh, 720px);
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   align-items: flex-start;
   text-align: left;
-  padding: 9rem 2.5rem 4.25rem;
+  padding: 7.5rem 2.5rem 4rem;
   max-width: 1440px;
   margin: 0 auto;
   width: 100%;
@@ -283,8 +288,16 @@ section.page-hero {
   margin-bottom: 1.85rem;
 }
 
-.hero h1 { font-size: clamp(2.8rem, 7.6vw, 6.2rem); }
-.page-hero h1 { font-size: clamp(2.5rem, 6.4vw, 5.1rem); }
+.hero h1 {
+  font-size: clamp(2rem, 7.6vw, 6.2rem);
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+.page-hero h1 {
+  font-size: clamp(1.9rem, 6.4vw, 5.1rem);
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
 
 .hero h1 .outline-word,
 .page-hero h1 .outline-word {
@@ -514,6 +527,7 @@ section.page-hero {
   color: inherit;
   display: flex;
   flex-direction: column;
+  min-width: 0;
   transition: background var(--bha-transition);
 }
 .portal-card:last-child { border-right: none; }
@@ -534,15 +548,16 @@ section.page-hero {
 .portal-collage {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
+  gap: 0.45rem;
+  padding: 0.45rem;
   width: 100%;
   height: 100%;
-  background: var(--bha-border-subtle);
+  background: #050507;
 }
 .portal-collage img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
@@ -990,6 +1005,17 @@ footer a:hover { color: var(--bha-accent-crimson); }
   section.page-hero,
   .gallery-section,
   footer { padding-left: 1.25rem; padding-right: 1.25rem; }
+  section.hero { min-height: auto; padding-top: 6rem; padding-bottom: 3rem; }
+  .hero-meta-bar { flex-direction: column; align-items: flex-start; gap: 0.4rem; margin-bottom: 1.5rem; padding-bottom: 1rem; }
+  .hero h1 { font-size: clamp(1.85rem, 8.2vw, 2.8rem); letter-spacing: -0.03em; line-height: 0.98; }
+  .page-hero h1 { font-size: clamp(1.75rem, 7.6vw, 2.5rem); letter-spacing: -0.03em; line-height: 0.98; }
+  .hero h1 .outline-word,
+  .page-hero h1 .outline-word { -webkit-text-stroke: 1px var(--bha-text-heading); }
+  .hero-bottom-row { grid-template-columns: minmax(0, 1fr); }
+  .portal-visual { height: 220px; }
+  .btn-group { width: 100%; }
+  .btn-group .btn-primary,
+  .btn-group .btn-secondary { width: 100%; }
   .section-header { grid-template-columns: 1fr; row-gap: 0.5rem; }
   .section-index { grid-row: auto; }
   .section-header .hero-tag,
