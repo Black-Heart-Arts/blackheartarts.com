@@ -5,7 +5,7 @@
 
   // Protection toast notification
   let toastTimer = null;
-  function showProtectionToast(msg = 'Protected artwork \u2014 \u00A9 Black Heart Arts (viewing only).') {
+  function showProtectionToast(msg = 'Protected artwork: \u00A9 Black Heart Arts (viewing only).') {
     let toast = document.getElementById('protection-toast');
     if (!toast) {
       toast = document.createElement('div');
