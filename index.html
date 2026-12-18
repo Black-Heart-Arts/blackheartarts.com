@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
+  <div class="print-notice">&copy; Black Heart Arts &mdash; Printing and saving artwork is disabled to protect intellectual property.</div>
+
   <header class="navbar">
     <a href="index.html" class="brand-logo">BLACK HEART <span>ARTS</span></a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
@@ -28,46 +30,94 @@
       <div class="btn-group">
         <a href="photography.html" class="btn-primary">Photography Portfolio</a>
         <a href="design.html" class="btn-secondary">Graphic Design Portfolio</a>
-        <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" class="btn-secondary" download="Shannon-Steel-Graphic-Design-Portfolio.pdf">Download Design PDF</a>
       </div>
+      <p class="protection-note">&copy; Black Heart Arts &bull; All photographs and designs are displayed for viewing only.</p>
     </section>
 
     <section class="gallery-section" id="portfolios">
       <div class="section-header">
         <h2>Portfolios</h2>
-        <p>Explore dedicated galleries for fine art &amp; narrative photography and print-ready graphic design.</p>
+        <p>Explore dedicated galleries for fine art photography and print-ready graphic design.</p>
       </div>
 
       <div class="portal-grid">
         <a href="photography.html" class="portal-card">
-          <div class="portal-visual portal-photo-visual">
-            <span class="card-badge">Gallery</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="13" r="4"/>
-              <path d="M4 8h3l2-3h6l2 3h3a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/>
-              <circle cx="18" cy="11" r="0.6" fill="currentColor"/>
-            </svg>
+          <div class="portal-visual protected-media">
+            <span class="card-badge">Memento Mori</span>
+            <div class="portal-collage">
+              <img src="images/photography/memento-mori-01.webp" alt="Memento Mori I preview" draggable="false" loading="lazy">
+              <img src="images/photography/memento-mori-04.webp" alt="Memento Mori IV preview" draggable="false" loading="lazy">
+              <img src="images/photography/memento-mori-02.webp" alt="Memento Mori II preview" draggable="false" loading="lazy">
+            </div>
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="portal-body">
             <h3>Photography Portfolio</h3>
-            <p>Fine art, narrative, live documentary, and editorial photography organized with category filters and a full-screen lightbox viewer.</p>
+            <p>Fine art still-life photography led by the <em>Memento Mori</em> series, displayed with static, protected previews.</p>
             <span class="portal-link">Enter Photography Gallery &rarr;</span>
           </div>
         </a>
 
         <a href="design.html" class="portal-card">
-          <div class="portal-visual">
-            <span class="card-badge">6 Works &bull; PDF</span>
+          <div class="portal-visual protected-media">
+            <span class="card-badge">6 Works &bull; Booklet</span>
             <div class="portal-collage">
-              <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Art Deco space poster preview" loading="lazy">
-              <img src="images/design/serpentine-lore.webp" alt="Serpentine Lore digital illustration preview" loading="lazy">
-              <img src="images/design/in-the-window.webp" alt="In the Window pop art illustration preview" loading="lazy">
+              <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Art Deco space poster preview" draggable="false" loading="lazy">
+              <img src="images/design/serpentine-lore.webp" alt="Serpentine Lore digital illustration preview" draggable="false" loading="lazy">
+              <img src="images/design/in-the-window.webp" alt="In the Window pop art illustration preview" draggable="false" loading="lazy">
             </div>
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="portal-body">
             <h3>Graphic Design Portfolio</h3>
-            <p>Poster design, editorial magazine spreads, illustration, and custom display typography &mdash; plus an embedded, web-optimized 1.51 MB PDF.</p>
-            <span class="portal-link">View Design Portfolio &amp; PDF &rarr;</span>
+            <p>Poster design, editorial magazine spreads, illustration, and custom display typography &mdash; plus an inline, view-only portfolio booklet.</p>
+            <span class="portal-link">View Design Portfolio &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="featured-photography" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 4.5rem;">
+      <div class="section-header">
+        <h2>Memento Mori</h2>
+        <div class="series-divider"></div>
+        <p>Highlights from the fine art still-life series. Visit the <a href="photography.html#memento-mori" style="color: var(--bha-accent-crimson); text-decoration: none;">Photography page</a> to view all 5 studies.</p>
+      </div>
+      <div class="grid">
+        <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
+          <div class="card-preview photo-frame protected-media">
+            <span class="card-badge">Memento Mori</span>
+            <img src="images/photography/memento-mori-01.webp" alt="Memento Mori I" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+          </div>
+          <div class="card-content">
+            <h3>Memento Mori I</h3>
+            <span class="card-tools">Fine Art Still Life</span>
+            <p>Antlered skull adorned with deep plum bloom, blush carnations, and butterfly.</p>
+          </div>
+        </a>
+        <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
+          <div class="card-preview photo-frame protected-media">
+            <span class="card-badge">Memento Mori</span>
+            <img src="images/photography/memento-mori-03.webp" alt="Memento Mori III" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+          </div>
+          <div class="card-content">
+            <h3>Memento Mori III</h3>
+            <span class="card-tools">Fine Art Still Life</span>
+            <p>Canine skull encircled by crimson-tipped roses and dried lavender.</p>
+          </div>
+        </a>
+        <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
+          <div class="card-preview photo-frame protected-media">
+            <span class="card-badge">Memento Mori</span>
+            <img src="images/photography/memento-mori-02.webp" alt="Memento Mori II" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+          </div>
+          <div class="card-content">
+            <h3>Memento Mori II</h3>
+            <span class="card-tools">Fine Art Still Life</span>
+            <p>Avian skull and warm carnation petals mirrored across dark obsidian glass.</p>
           </div>
         </a>
       </div>
@@ -76,13 +126,14 @@
     <section class="gallery-section" id="featured-design" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 4.5rem;">
       <div class="section-header">
         <h2>Featured Design Highlights</h2>
-        <p>A quick glimpse from the latest portfolio edition. Visit the full <a href="design.html" style="color: var(--bha-accent-crimson); text-decoration: none;">Graphic Design page</a> for all 6 pieces and the complete PDF.</p>
+        <p>A quick glimpse from the latest portfolio edition. Visit the full <a href="design.html" style="color: var(--bha-accent-crimson); text-decoration: none;">Graphic Design page</a> for all 6 pieces and the complete booklet.</p>
       </div>
       <div class="grid">
         <a href="design.html#selected-works" class="card" style="text-decoration: none;">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Poster</span>
-            <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Travel Poster" loading="lazy">
+            <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Travel Poster" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>&ldquo;Jupiter Awaits...&rdquo;</h3>
@@ -91,9 +142,10 @@
           </div>
         </a>
         <a href="design.html#selected-works" class="card" style="text-decoration: none;">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Editorial</span>
-            <img src="images/design/mr-myth-editorial-spread.webp" alt="Mr. Myth Editorial Magazine Spread" loading="lazy">
+            <img src="images/design/mr-myth-editorial-spread.webp" alt="Mr. Myth Editorial Magazine Spread" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>Mr. Myth Editorial Spread</h3>
@@ -102,9 +154,10 @@
           </div>
         </a>
         <a href="design.html#selected-works" class="card" style="text-decoration: none;">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Event Flyer</span>
-            <img src="images/design/kaia-arts-dallas-flyer.webp" alt="kAiA Arts Dallas Event Flyer" loading="lazy">
+            <img src="images/design/kaia-arts-dallas-flyer.webp" alt="kAiA Arts Dallas Event Flyer" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>kAiA Arts Dallas Flyer</h3>
@@ -136,7 +189,6 @@
       <a href="index.html">Home</a>
       <a href="photography.html">Photography</a>
       <a href="design.html">Graphic Design</a>
-      <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" download>Download Design PDF (1.51 MB)</a>
       <a href="https://github.com/Black-Heart-Arts" target="_blank" rel="noopener">GitHub</a>
     </div>
     <p>&copy; <span id="current-year">2026</span> Black Heart Arts &bull; Shannon Steel. All rights reserved.</p>

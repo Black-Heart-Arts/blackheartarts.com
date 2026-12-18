@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
+  <div class="print-notice">&copy; Black Heart Arts &mdash; Printing and saving artwork is disabled to protect intellectual property.</div>
+
   <header class="navbar">
     <a href="index.html" class="brand-logo">BLACK HEART <span>ARTS</span></a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
@@ -32,15 +34,15 @@
       <p>Illustration, custom display typography, poster design, and multi-column editorial layouts built with Adobe Illustrator, InDesign, Photoshop, and Procreate.</p>
       <div class="btn-group">
         <a href="#selected-works" class="btn-primary">Browse Gallery</a>
-        <a href="#portfolio-pdf" class="btn-secondary">View Portfolio PDF</a>
-        <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" class="btn-secondary" download="Shannon-Steel-Graphic-Design-Portfolio.pdf">Download PDF (1.51 MB)</a>
+        <a href="#portfolio-booklet" class="btn-secondary">View Complete Booklet</a>
       </div>
+      <p class="protection-note">&copy; Black Heart Arts &bull; All artwork is protected for viewing only and may not be downloaded or reproduced.</p>
     </section>
 
     <section class="gallery-section" id="selected-works">
       <div class="section-header">
         <h2>Selected Works</h2>
-        <p>Click any piece to inspect it at full scale with project details and tools used. Use arrow keys to step through the collection.</p>
+        <p>Select any piece for a static enlarged preview with project details and tools used. Use arrow keys to step through the collection.</p>
       </div>
 
       <div class="filter-bar" role="tablist" aria-label="Filter design works">
@@ -60,9 +62,10 @@
           data-tools="Adobe Illustrator"
           data-full="images/design/jupiter-awaits.webp"
           data-desc="A retro-futuristic space tourism poster blending Art Deco geometric framing and metallic gradients with textured planetary illustration to create an inviting sense of wonder.">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Poster</span>
-            <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Art Deco space travel poster" loading="lazy">
+            <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Art Deco space travel poster" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>&ldquo;Jupiter Awaits...&rdquo; Travel Poster</h3>
@@ -79,9 +82,10 @@
           data-tools="Adobe InDesign &bull; Adobe Photoshop"
           data-full="images/design/kaia-arts-dallas-flyer.webp"
           data-desc="Promotional event collateral created hypothetically for kAiA Arts Dallas, a youth mental wellness non-profit. Combines high-contrast documentary photography with clean typographic hierarchy to communicate event details and mission impact clearly.">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Event Flyer</span>
-            <img src="images/design/kaia-arts-dallas-flyer.webp" alt="kAiA Arts Dallas Come Laugh at Us event flyer" loading="lazy">
+            <img src="images/design/kaia-arts-dallas-flyer.webp" alt="kAiA Arts Dallas Come Laugh at Us event flyer" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>kAiA Arts Dallas Event Flyer</h3>
@@ -98,9 +102,10 @@
           data-tools="Adobe Illustrator"
           data-full="images/design/in-the-window.webp"
           data-desc="A bold, pop-art-inspired vector illustration exploring color contrast and optical rhythm, pairing vibrant halftone dot patterns with stark vertical black-and-white stripes.">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Illustration</span>
-            <img src="images/design/in-the-window.webp" alt="In the Window pop art halftone cat vector illustration" loading="lazy">
+            <img src="images/design/in-the-window.webp" alt="In the Window pop art halftone cat vector illustration" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>&ldquo;In the Window&rdquo; Pop Art Illustration</h3>
@@ -117,9 +122,10 @@
           data-tools="Adobe Illustrator &bull; Procreate"
           data-full="images/design/serpentine-lore.webp"
           data-desc="An atmospheric digital illustration focusing on organic form, fluid linework, mosaic framing, and moody tonal storytelling anchored by custom ornamental typography.">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Illustration</span>
-            <img src="images/design/serpentine-lore.webp" alt="Serpentine Lore digital illustration featuring coiled snake and patterned backdrop" loading="lazy">
+            <img src="images/design/serpentine-lore.webp" alt="Serpentine Lore digital illustration featuring coiled snake and patterned backdrop" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>&ldquo;Serpentine Lore&rdquo; Illustration</h3>
@@ -136,9 +142,10 @@
           data-tools="Adobe InDesign"
           data-full="images/design/mr-myth-editorial-spread.webp"
           data-desc="Multi-column editorial layout demonstrating grid discipline, oversized drop-cap styling, text wrapping around high-contrast black cat photography, and balanced whitespace for long-form print storytelling.">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Editorial Spread</span>
-            <img src="images/design/mr-myth-editorial-spread.webp" alt="La Revolution Mr. Myth editorial magazine spread" loading="lazy">
+            <img src="images/design/mr-myth-editorial-spread.webp" alt="La Revolution Mr. Myth editorial magazine spread" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>Editorial Magazine Spread</h3>
@@ -155,9 +162,10 @@
           data-tools="Adobe Illustrator &bull; Adobe Photoshop"
           data-full="images/design/cake-parade-poster.webp"
           data-desc="Promotional event poster utilizing custom dimensional display typography filled with playful frosting textures, hand-rendered highlights, and layered sprinkle framing to set an inviting tone for a gallery opening.">
-          <div class="card-preview artwork">
+          <div class="card-preview artwork protected-media">
             <span class="card-badge">Poster &amp; Type</span>
-            <img src="images/design/cake-parade-poster.webp" alt="Cake Parade event poster with custom frosted display lettering" loading="lazy">
+            <img src="images/design/cake-parade-poster.webp" alt="Cake Parade event poster with custom frosted display lettering" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
           </div>
           <div class="card-content">
             <h3>Cake Parade Event Poster</h3>
@@ -168,29 +176,58 @@
       </div>
     </section>
 
-    <section class="gallery-section pdf-section" id="portfolio-pdf">
+    <section class="gallery-section booklet-section" id="portfolio-booklet">
       <div class="section-header">
-        <h2>Complete Portfolio PDF</h2>
-        <p>Optimized for fast web viewing and download while preserving full vector sharpness and typography (compressed from 20.56 MB to 1.51 MB with zero visual loss).</p>
+        <h2>Complete Portfolio Booklet</h2>
+        <p>Displayed inline as protected, view-only plates with downloads disabled to safeguard original artwork.</p>
       </div>
 
-      <div class="pdf-shell">
-        <div class="pdf-toolbar">
-          <div class="pdf-meta">
-            <strong>Shannon-Steel-Graphic-Design-Portfolio.pdf</strong>
-            <span class="size-pill">1.51 MB &bull; 7 Pages</span>
+      <div class="booklet-shell">
+        <div class="booklet-toolbar">
+          <div class="booklet-meta">
+            <strong>Shannon Steel &mdash; Graphic Design Portfolio</strong>
+            <span class="size-pill">7 Pages &bull; View Only</span>
           </div>
-          <div class="pdf-actions">
-            <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" target="_blank" rel="noopener" class="btn-secondary btn-sm">Open Full Screen</a>
-            <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" download="Shannon-Steel-Graphic-Design-Portfolio.pdf" class="btn-primary btn-sm">Download PDF</a>
-          </div>
+          <a href="mailto:contact@blackheartarts.com?subject=Portfolio%20Request%20%E2%80%94%20Black%20Heart%20Arts" class="btn-secondary btn-sm">Request Private Review Copy</a>
         </div>
-        <object class="pdf-frame" data="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf#view=FitH" type="application/pdf" aria-label="Shannon Steel Graphic Design Portfolio PDF">
-          <div class="pdf-fallback">
-            <p>Your browser does not display embedded PDFs inline.</p>
-            <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" target="_blank" rel="noopener" class="btn-primary">Open Portfolio PDF (1.51 MB)</a>
-          </div>
-        </object>
+
+        <div class="booklet-stack">
+          <figure class="booklet-page protected-media">
+            <img src="images/design/portfolio-toc.webp" alt="Portfolio table of contents" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Overview &amp; Contents</figcaption>
+          </figure>
+          <figure class="booklet-page protected-media">
+            <img src="images/design/jupiter-awaits.webp" alt="Page 1 — Jupiter Awaits Travel Poster" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Page 1 &mdash; &ldquo;Jupiter Awaits...&rdquo; Travel Poster</figcaption>
+          </figure>
+          <figure class="booklet-page protected-media">
+            <img src="images/design/kaia-arts-dallas-flyer.webp" alt="Page 2 — kAiA Arts Dallas Event Flyer" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Page 2 &mdash; kAiA Arts Dallas Event Flyer</figcaption>
+          </figure>
+          <figure class="booklet-page protected-media">
+            <img src="images/design/in-the-window.webp" alt="Page 3 — In the Window Pop Art Illustration" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Page 3 &mdash; &ldquo;In the Window&rdquo; Pop Art Illustration</figcaption>
+          </figure>
+          <figure class="booklet-page protected-media">
+            <img src="images/design/serpentine-lore.webp" alt="Page 4 — Serpentine Lore Illustration" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Page 4 &mdash; &ldquo;Serpentine Lore&rdquo; Illustration</figcaption>
+          </figure>
+          <figure class="booklet-page protected-media">
+            <img src="images/design/mr-myth-editorial-spread.webp" alt="Page 5 — Editorial Magazine Spread" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Page 5 &mdash; Editorial Magazine Spread</figcaption>
+          </figure>
+          <figure class="booklet-page protected-media">
+            <img src="images/design/cake-parade-poster.webp" alt="Page 6 — Cake Parade Event Poster" draggable="false" loading="lazy">
+            <div class="media-shield" aria-hidden="true"></div>
+            <figcaption class="booklet-caption">Page 6 &mdash; Cake Parade Event Poster</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </main>
@@ -200,8 +237,10 @@
     <button class="modal-arrow next" id="modal-next" aria-label="Next piece">&#8250;</button>
     <div class="modal-content">
       <button class="modal-close" id="modal-close" aria-label="Close lightbox">&times;</button>
-      <div class="modal-media" id="modal-media">
-        <img id="modal-img" alt="">
+      <div class="modal-media protected-media" id="modal-media">
+        <img id="modal-img" alt="" draggable="false">
+        <div class="media-shield" aria-hidden="true"></div>
+        <span class="modal-watermark" aria-hidden="true">&copy; Black Heart Arts</span>
       </div>
       <div class="modal-meta-row">
         <span id="modal-category"></span>
@@ -210,6 +249,7 @@
       </div>
       <h2 class="modal-title" id="modal-title"></h2>
       <p class="modal-desc" id="modal-desc"></p>
+      <p class="modal-rights">&copy; Black Heart Arts &mdash; Static preview only. Downloading or reproducing this artwork is prohibited.</p>
       <div class="modal-nav-row">
         <button type="button" class="btn-secondary btn-sm" id="modal-prev-inline">&larr; Prev</button>
         <span class="modal-counter" id="modal-counter">1 / 6</span>
@@ -224,7 +264,6 @@
       <a href="index.html">Home</a>
       <a href="photography.html">Photography</a>
       <a href="design.html">Graphic Design</a>
-      <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" download>Download Design PDF</a>
       <a href="mailto:contact@blackheartarts.com">contact@blackheartarts.com</a>
     </div>
     <p>&copy; <span id="current-year">2026</span> Black Heart Arts &bull; Shannon Steel. All rights reserved.</p>
