@@ -112,6 +112,27 @@ header.navbar {
   z-index: 1000;
 }
 
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.nav-contact {
+  color: var(--bha-text-muted);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding-right: 1.5rem;
+  border-right: 1px solid var(--bha-border-subtle);
+  transition: color var(--bha-transition);
+}
+.nav-contact:hover { color: var(--bha-accent-crimson); }
+
 .brand-logo {
   font-family: var(--bha-font-display);
   font-size: 0.95rem;
@@ -986,6 +1007,9 @@ footer a:hover { color: var(--bha-accent-crimson); }
 
 @media (max-width: 768px) {
   header.navbar { padding: 0.9rem 1.25rem; }
+  .nav-left { gap: 0.75rem; }
+  .nav-contact { font-size: 0.65rem; letter-spacing: 0.14em; padding-right: 0.75rem; }
+  .brand-logo { font-size: 0.82rem; letter-spacing: 0.16em; }
   .nav-toggle { display: flex; }
   nav.nav-links {
     position: fixed;
