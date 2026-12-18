@@ -3,87 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Black Heart Arts — Digital Art & Exploratory Media</title>
-  <meta name="description" content="Official website and curated art portfolio for Black Heart Arts.">
+  <title>Black Heart Arts — Photography, Graphic Design &amp; Visual Media</title>
+  <meta name="description" content="Official website, photography gallery, and graphic design portfolio for Black Heart Arts by Shannon Steel.">
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
   <header class="navbar">
-    <a href="#" class="brand-logo">BLACK HEART <span>ARTS</span></a>
+    <a href="index.html" class="brand-logo">BLACK HEART <span>ARTS</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav class="nav-links">
-      <a href="#gallery" class="active">Gallery</a>
+      <a href="index.html" class="active">Home</a>
+      <a href="photography.html">Photography</a>
+      <a href="design.html">Graphic Design</a>
       <a href="#about">About</a>
-      <a href="#contact" class="btn-primary">Inquire</a>
+      <a href="#contact" class="btn-primary btn-sm">Inquire</a>
     </nav>
   </header>
 
-  <section class="hero">
-    <div class="hero-tag">Curated Digital Collection</div>
-    <h1>Exploratory Form, Dark Aesthetics, & Digital Vision.</h1>
-    <p>A contemporary studio crafting high-concept digital art, immersive visual experiences, and exploratory media.</p>
-    <div style="display: flex; gap: 1rem;">
-      <a href="#gallery" class="btn-primary">Explore Gallery</a>
-      <a href="https://github.com/Black-Heart-Arts" class="btn-primary" style="background: transparent; border: 1px solid var(--bha-border-subtle); color: var(--bha-text-heading);" target="_blank">GitHub Studio</a>
-    </div>
-  </section>
+  <main>
+    <section class="hero">
+      <div class="hero-tag">Curated Visual Portfolios</div>
+      <h1>Exploratory Form, Dark Aesthetics, &amp; Visual Storytelling.</h1>
+      <p>The photography, graphic design, and digital art studio of Shannon Steel &mdash; uniting fine art photography with bold editorial layout, custom typography, and illustration.</p>
+      <div class="btn-group">
+        <a href="photography.html" class="btn-primary">Photography Portfolio</a>
+        <a href="design.html" class="btn-secondary">Graphic Design Portfolio</a>
+        <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" class="btn-secondary" download="Shannon-Steel-Graphic-Design-Portfolio.pdf">Download Design PDF</a>
+      </div>
+    </section>
 
-  <section class="gallery-section" id="gallery">
-    <div class="section-header">
-      <h2>Featured Works</h2>
-      <p>Original digital compositions, visual experiments, and generative studies.</p>
-    </div>
-    <div class="grid">
-      <div class="card">
-        <div class="card-preview">
-          <span class="card-badge">Digital Canvas</span>
-          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-        </div>
-        <div class="card-content">
-          <h3>Obsidian Echo</h3>
-          <p>High-contrast generative composition exploring recursive depth and shadows.</p>
+    <section class="gallery-section" id="portfolios">
+      <div class="section-header">
+        <h2>Portfolios</h2>
+        <p>Explore dedicated galleries for fine art &amp; narrative photography and print-ready graphic design.</p>
+      </div>
+
+      <div class="portal-grid">
+        <a href="photography.html" class="portal-card">
+          <div class="portal-visual portal-photo-visual">
+            <span class="card-badge">Gallery</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="13" r="4"/>
+              <path d="M4 8h3l2-3h6l2 3h3a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/>
+              <circle cx="18" cy="11" r="0.6" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="portal-body">
+            <h3>Photography Portfolio</h3>
+            <p>Fine art, narrative, live documentary, and editorial photography organized with category filters and a full-screen lightbox viewer.</p>
+            <span class="portal-link">Enter Photography Gallery &rarr;</span>
+          </div>
+        </a>
+
+        <a href="design.html" class="portal-card">
+          <div class="portal-visual">
+            <span class="card-badge">6 Works &bull; PDF</span>
+            <div class="portal-collage">
+              <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Art Deco space poster preview" loading="lazy">
+              <img src="images/design/serpentine-lore.webp" alt="Serpentine Lore digital illustration preview" loading="lazy">
+              <img src="images/design/in-the-window.webp" alt="In the Window pop art illustration preview" loading="lazy">
+            </div>
+          </div>
+          <div class="portal-body">
+            <h3>Graphic Design Portfolio</h3>
+            <p>Poster design, editorial magazine spreads, illustration, and custom display typography &mdash; plus an embedded, web-optimized 1.51 MB PDF.</p>
+            <span class="portal-link">View Design Portfolio &amp; PDF &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="featured-design" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 4.5rem;">
+      <div class="section-header">
+        <h2>Featured Design Highlights</h2>
+        <p>A quick glimpse from the latest portfolio edition. Visit the full <a href="design.html" style="color: var(--bha-accent-crimson); text-decoration: none;">Graphic Design page</a> for all 6 pieces and the complete PDF.</p>
+      </div>
+      <div class="grid">
+        <a href="design.html#selected-works" class="card" style="text-decoration: none;">
+          <div class="card-preview artwork">
+            <span class="card-badge">Poster</span>
+            <img src="images/design/jupiter-awaits.webp" alt="Jupiter Awaits Travel Poster" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>&ldquo;Jupiter Awaits...&rdquo;</h3>
+            <span class="card-tools">Adobe Illustrator</span>
+            <p>Retro-futuristic Art Deco space tourism poster with metallic gradients and textured planetary illustration.</p>
+          </div>
+        </a>
+        <a href="design.html#selected-works" class="card" style="text-decoration: none;">
+          <div class="card-preview artwork">
+            <span class="card-badge">Editorial</span>
+            <img src="images/design/mr-myth-editorial-spread.webp" alt="Mr. Myth Editorial Magazine Spread" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Mr. Myth Editorial Spread</h3>
+            <span class="card-tools">Adobe InDesign</span>
+            <p>Multi-column magazine layout with oversized drop-cap styling, wrapped text, and high-contrast photography.</p>
+          </div>
+        </a>
+        <a href="design.html#selected-works" class="card" style="text-decoration: none;">
+          <div class="card-preview artwork">
+            <span class="card-badge">Event Flyer</span>
+            <img src="images/design/kaia-arts-dallas-flyer.webp" alt="kAiA Arts Dallas Event Flyer" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>kAiA Arts Dallas Flyer</h3>
+            <span class="card-tools">Adobe InDesign &bull; Photoshop</span>
+            <p>Youth mental wellness non-profit event collateral pairing documentary photography with clean hierarchy.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="gallery-section about-section" id="about">
+      <div class="section-header">
+        <h2>About the Studio</h2>
+        <p>Black Heart Arts is the independent creative studio of Shannon Steel &mdash; combining professional fine art and narrative photography with formal training in graphic design, editorial layout, typography, and digital illustration.</p>
+        <div class="disciplines">
+          <span class="discipline-pill">Fine Art Photography</span>
+          <span class="discipline-pill">Narrative &amp; Documentary</span>
+          <span class="discipline-pill">Editorial Layout (InDesign)</span>
+          <span class="discipline-pill">Vector Illustration (Illustrator)</span>
+          <span class="discipline-pill">Photo Retouching (Photoshop)</span>
+          <span class="discipline-pill">Display Typography</span>
         </div>
       </div>
-      <div class="card">
-        <div class="card-preview">
-          <span class="card-badge">Mixed Media</span>
-          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-        </div>
-        <div class="card-content">
-          <h3>Crimson Horizon</h3>
-          <p>Atmospheric study combining architectural geometry with ambient radiant light.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-preview">
-          <span class="card-badge">Concept Art</span>
-          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-        </div>
-        <div class="card-content">
-          <h3>Vortex Reverie</h3>
-          <p>Particle simulation capturing kinetic energy in suspended dark space.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="modal" id="lightbox-modal">
-    <div class="modal-content">
-      <button class="modal-close" id="modal-close">&times;</button>
-      <h2 id="modal-title" style="font-family: var(--bha-font-display); color: var(--bha-text-heading); margin-bottom: 1rem;"></h2>
-      <p id="modal-desc" style="color: var(--bha-text-muted); margin-bottom: 1.5rem;"></p>
-      <a href="#contact" class="btn-primary" onclick="document.getElementById('lightbox-modal').classList.remove('active')">Inquire About This Piece</a>
-    </div>
-  </div>
-
-  <section class="gallery-section" id="about" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 6rem;">
-    <div class="section-header">
-      <h2>About the Studio</h2>
-      <p>Black Heart Arts is an independent digital art and creative engineering collective dedicated to original visual expression, generative design, and high-fidelity digital art curation.</p>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer id="contact">
-    <p>&copy; <span id="current-year">2026</span> Black Heart Arts. All rights reserved. &bull; Hosted on Azure Callisto VM</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="photography.html">Photography</a>
+      <a href="design.html">Graphic Design</a>
+      <a href="assets/Shannon-Steel-Graphic-Design-Portfolio.pdf" download>Download Design PDF (1.51 MB)</a>
+      <a href="https://github.com/Black-Heart-Arts" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>&copy; <span id="current-year">2026</span> Black Heart Arts &bull; Shannon Steel. All rights reserved.</p>
     <p style="margin-top: 0.5rem;"><a href="mailto:contact@blackheartarts.com">contact@blackheartarts.com</a></p>
   </footer>
 
