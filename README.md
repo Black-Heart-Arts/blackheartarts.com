@@ -31,5 +31,5 @@ Pushes to `main` automatically verify and sync site files to Azure Callisto VM v
 ## Contact
 
 - **Email**: [contact@blackheartarts.com](mailto:contact@blackheartarts.com)
-- **Instagram**: [@shannonsteel.art](https://www.instagram.com/shannonsteel.art/)
+- **Instagram**: [@shannonsteel.art](https://www.instagram.com/shannonsteel.art/) &bull; [@theblackheartarts](https://www.instagram.com/theblackheartarts/)
 - **Website**: [https://blackheartarts.com](https://blackheartarts.com)
