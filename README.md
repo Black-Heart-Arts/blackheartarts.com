@@ -1,73 +1,35 @@
-﻿# Black Heart Arts — Official Website & Art Gallery
+﻿# Black Heart Arts
 
-<p align="center">
-  <a href="https://github.com/Black-Heart-Arts/blackheartarts.com/actions"><img src="https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-brightgreen?logo=github-actions&logoColor=white" alt="CI/CD"></a>
-  <a href="https://blackheartarts.com"><img src="https://img.shields.io/badge/Live%20Site-BlackHeartArts.com-e63946?logo=google-chrome&logoColor=white" alt="Live Site"></a>
-  <a href="https://azure.microsoft.com/"><img src="https://img.shields.io/badge/Hosted%20On-Azure%20Callisto%20VM-0078D4?logo=microsoft-azure&logoColor=white" alt="Azure"></a>
-  <a href="https://nginx.org/"><img src="https://img.shields.io/badge/Web%20Server-Nginx%201.27-009639?logo=nginx&logoColor=white" alt="Nginx"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/SSL-Let's%20Encrypt-003A70?logo=letsencrypt&logoColor=white" alt="SSL"></a>
-</p>
+Official website and curated portfolios for **[Black Heart Arts](https://blackheartarts.com)** by **Shannon Steel**, featuring fine art photography and graphic design deployed via GitHub Actions to an Azure Linux Virtual Machine (**Callisto**).
 
-Official website and digital art showcase for **[Black Heart Arts](https://blackheartarts.com)**, deployed with automated CI/CD via GitHub Actions to an Azure Linux Virtual Machine (**Callisto**).
+## Site Structure
 
----
+- **`index.html`**: Studio home page with architectural Swiss Helvetica layout, index strip, portfolio portals, and featured highlights.
+- **`photography.html`**:
+  - **01 Memento Mori** (5 works): *Deer Skull*, *Bird Skull*, *Wolf Skull*, *Wolf Skull II*, *Deer Skull II*.
+  - **02 Southern Gothic** (11 monochrome works): *Nissa*, *Another Voice*, *Pottsboro*, *One Way*, *Ms. Peregrine*, *The Old Ice House*, *Tishomingo*, *Tarantula with Converse*, *A Brief Encounter*, *Magnolia*, *A Southern Covid Easter*.
+- **`design.html`**: 6 curated graphic design works with category filters and static lightbox previews.
+- **`404.html`**, **`favicon.svg`**, **`robots.txt`**, **`sitemap.xml`**: Error page, brand monogram favicon, and search metadata.
 
-## Features
+## Design & Protection
 
-- **Obsidian & Crimson Dark Aesthetic**: Custom design tokens with ambient card glow effects.
-- **Interactive Lightbox Viewer**: Full-screen modal overlay for art inspection.
-- **Automated CI/CD Pipeline**: Instant deployments to Azure VM Callisto on push to `main`.
-- **Hardened Security Controls**: Complete obfuscation of server IPs, deploy keys, and credentials via GitHub Encrypted Secrets.
-- **SSL / TLS**: Automated renewal with Let's Encrypt and HTTP-to-HTTPS redirect.
-
----
-
-## Repository Structure
-
-```text
-blackheartarts.com/
-├── .github/
-│   └── workflows/
-│       └── deploy.yml        # Automated CI/CD deployment to Callisto
-├── css/
-│   ├── brand.css             # Design tokens (colors, typography, shadows)
-│   └── main.css              # Master styling and layout
-├── js/
-│   └── main.js               # Lightbox modal and interactive scripts
-├── images/                   # High-resolution gallery assets
-├── index.html                # Gallery home page
-└── README.md
-```
-
----
+- **Avant-Garde Swiss Helvetica Aesthetic**: `'Helvetica Neue', Helvetica, 'Inter', Arial, sans-serif` with sharp `0px` geometry, hairline grids, outlined display words, and crimson index numerals.
+- **Image & IP Protection**: Baked `© BLACK HEART ARTS` watermarks and corner signatures, `960 px` max web sizing, stripped EXIF metadata, transparent overlay shields, disabled right-click/drag/copy on media, static modest lightbox enlargements, and print suppression.
 
 ## Local Development
 
 ```bash
-# Clone the repository
-git clone https://github.com/Black-Heart-Arts/blackheartarts.com.git
-cd blackheartarts.com
-
-# Serve locally
 python -m http.server 8080
 ```
 
-Open [`http://localhost:8080`](http://localhost:8080) in your browser.
+Open `http://localhost:8080` in your browser.
 
----
+## Deployment
 
-## Security & Secrets Management
-
-The deployment pipeline is executed using isolated GitHub Encrypted Secrets:
-- **`AZURE_VM_HOST`**: Production server IP (masked in CI logs).
-- **`AZURE_VM_USERNAME`**: Deployment user account (`callisto`).
-- **`AZURE_DEPLOY_PATH`**: Production web root (`/var/www/blackheartarts.com/public_html/`).
-- **`AZURE_SSH_KEY`**: Dedicated, restricted Ed25519 deploy key registered on Callisto.
-
----
+Pushes to `main` automatically verify and sync site files to Azure Callisto VM via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) using GitHub Encrypted Secrets (`AZURE_VM_HOST`, `AZURE_VM_USERNAME`, `AZURE_DEPLOY_PATH`, `AZURE_SSH_KEY`).
 
 ## Contact
 
-**Black Heart Arts**  
-Email: [contact@blackheartarts.com](mailto:contact@blackheartarts.com)  
-Website: [https://blackheartarts.com](https://blackheartarts.com)
+- **Email**: [shannon@blackheartarts.com](mailto:shannon@blackheartarts.com)
+- **Instagram**: [@shannonsteel.art](https://www.instagram.com/shannonsteel.art/)
+- **Website**: [https://blackheartarts.com](https://blackheartarts.com)
