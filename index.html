@@ -26,11 +26,8 @@
     <a href="index.html" class="brand-logo">BLACK HEART <span>ARTS</span></a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav class="nav-links">
-      <a href="index.html" class="active">Home</a>
       <a href="photography.html">Photography</a>
       <a href="design.html">Graphic Design</a>
-      <a href="#about">About</a>
-      <a href="#contact" class="btn-primary btn-sm">Inquire</a>
     </nav>
   </header>
 
@@ -54,12 +51,11 @@
       </div>
     </section>
 
-    <div class="index-strip">
-      <span><strong>01</strong> Portfolios</span>
-      <span><strong>02</strong> Memento Mori (05)</span>
-      <span><strong>03</strong> Southern Gothic (11)</span>
-      <span><strong>04</strong> Graphic Design (06)</span>
-      <span><strong>05</strong> Studio Profile</span>
+    <div class="index-strip" role="navigation" aria-label="Page sections">
+      <a href="#portfolios"><strong>01</strong> Portfolios</a>
+      <a href="#featured-photography"><strong>02</strong> Photography (16)</a>
+      <a href="#featured-design"><strong>03</strong> Graphic Design (06)</a>
+      <a href="#about"><strong>04</strong> Studio Profile</a>
     </div>
 
     <section class="gallery-section" id="portfolios">
@@ -70,22 +66,28 @@
       </div>
 
       <div class="portal-grid">
-        <a href="photography.html" class="portal-card">
-          <div class="portal-visual protected-media">
-            <span class="card-badge">16 Works &bull; 2 Series</span>
-            <div class="portal-collage">
-              <img src="images/photography/memento-mori-01.webp" alt="Deer Skull preview" draggable="false" loading="lazy">
-              <img src="images/photography/southern-gothic-01.webp" alt="Nissa preview" draggable="false" loading="lazy">
-              <img src="images/photography/southern-gothic-04.webp" alt="One Way preview" draggable="false" loading="lazy">
+        <div class="portal-card">
+          <a href="photography.html" class="portal-card-top">
+            <div class="portal-visual protected-media">
+              <span class="card-badge">16 Works &bull; 2 Series</span>
+              <div class="portal-collage">
+                <img src="images/photography/memento-mori-01.webp" alt="Deer Skull preview" draggable="false" loading="lazy">
+                <img src="images/photography/southern-gothic-01.webp" alt="Nissa preview" draggable="false" loading="lazy">
+                <img src="images/photography/southern-gothic-04.webp" alt="One Way preview" draggable="false" loading="lazy">
+              </div>
+              <div class="media-shield" aria-hidden="true"></div>
             </div>
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
+          </a>
           <div class="portal-body">
-            <h3>Photography Portfolio</h3>
-            <p>Fine art still life and monochrome narrative photography across <em>Memento Mori</em> and <em>Southern Gothic</em>, displayed with static, protected previews.</p>
-            <span class="portal-link">Enter Photography Gallery &rarr;</span>
+            <a href="photography.html" class="portal-title-link"><h3>Photography Portfolio</h3></a>
+            <p>Fine art still life and monochrome narrative photography across two curated series, displayed with static, protected previews.</p>
+            <div class="portal-sublinks">
+              <a href="photography.html#memento-mori">01 Memento Mori (05) &rarr;</a>
+              <a href="photography.html#southern-gothic">02 Southern Gothic (11) &rarr;</a>
+            </div>
+            <a href="photography.html" class="portal-link" style="text-decoration: none;">Enter Photography Gallery &rarr;</a>
           </div>
-        </a>
+        </div>
 
         <a href="design.html" class="portal-card">
           <div class="portal-visual protected-media">
@@ -109,98 +111,114 @@
     <section class="gallery-section" id="featured-photography" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 4.5rem;">
       <div class="section-header">
         <span class="section-index">02</span>
-        <h2>Memento Mori</h2>
-        <p>Highlights from the fine art still-life series. Visit the <a href="photography.html#memento-mori" style="color: var(--bha-accent-crimson); text-decoration: none;">Photography page</a> to view all 5 studies.</p>
+        <h2>Photography</h2>
+        <p>Two fine art series, <em>Memento Mori</em> and <em>Southern Gothic</em>. Select either series below to explore the full archive.</p>
       </div>
-      <div class="grid">
-        <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
-          <div class="card-preview photo-frame protected-media">
-            <span class="card-badge">Memento Mori</span>
-            <img src="images/photography/memento-mori-01.webp" alt="Deer Skull" draggable="false" loading="lazy">
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
-          <div class="card-content">
-            <h3>Deer Skull</h3>
-            <span class="card-tools">Fine Art Still Life</span>
-            <p>Deer skull adorned with deep plum bloom, blush carnations, and butterfly.</p>
-          </div>
-        </a>
-        <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
-          <div class="card-preview photo-frame protected-media">
-            <span class="card-badge">Memento Mori</span>
-            <img src="images/photography/memento-mori-03.webp" alt="Wolf Skull" draggable="false" loading="lazy">
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
-          <div class="card-content">
-            <h3>Wolf Skull</h3>
-            <span class="card-tools">Fine Art Still Life</span>
-            <p>Wolf skull encircled by crimson-tipped roses and dried lavender.</p>
-          </div>
-        </a>
-        <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
-          <div class="card-preview photo-frame protected-media">
-            <span class="card-badge">Memento Mori</span>
-            <img src="images/photography/memento-mori-02.webp" alt="Bird Skull" draggable="false" loading="lazy">
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
-          <div class="card-content">
-            <h3>Bird Skull</h3>
-            <span class="card-tools">Fine Art Still Life</span>
-            <p>Bird skull and warm carnation petals mirrored across dark obsidian glass.</p>
-          </div>
-        </a>
-      </div>
-    </section>
 
-    <section class="gallery-section" id="featured-southern-gothic" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 4.5rem;">
-      <div class="section-header">
-        <span class="section-index">03</span>
-        <h2>Southern Gothic</h2>
-        <p>Highlights from the monochrome series. Visit the <a href="photography.html#southern-gothic" style="color: var(--bha-accent-crimson); text-decoration: none;">Photography page</a> to view all 11 works.</p>
+      <div class="subseries-block" id="home-memento-mori">
+        <div class="subseries-header">
+          <h3><span class="sub-index">02.1</span>Memento Mori</h3>
+          <p>Fine art still-life studies (05 works)</p>
+        </div>
+        <div class="grid">
+          <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
+            <div class="card-preview photo-frame protected-media">
+              <span class="card-badge">Memento Mori</span>
+              <img src="images/photography/memento-mori-01.webp" alt="Deer Skull" draggable="false" loading="lazy">
+              <div class="media-shield" aria-hidden="true"></div>
+            </div>
+            <div class="card-content">
+              <h3>Deer Skull</h3>
+              <span class="card-tools">Fine Art Still Life</span>
+              <p>Deer skull adorned with deep plum bloom, blush carnations, and butterfly.</p>
+            </div>
+          </a>
+          <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
+            <div class="card-preview photo-frame protected-media">
+              <span class="card-badge">Memento Mori</span>
+              <img src="images/photography/memento-mori-03.webp" alt="Wolf Skull" draggable="false" loading="lazy">
+              <div class="media-shield" aria-hidden="true"></div>
+            </div>
+            <div class="card-content">
+              <h3>Wolf Skull</h3>
+              <span class="card-tools">Fine Art Still Life</span>
+              <p>Wolf skull encircled by crimson-tipped roses and dried lavender.</p>
+            </div>
+          </a>
+          <a href="photography.html#memento-mori" class="card" style="text-decoration: none;">
+            <div class="card-preview photo-frame protected-media">
+              <span class="card-badge">Memento Mori</span>
+              <img src="images/photography/memento-mori-02.webp" alt="Bird Skull" draggable="false" loading="lazy">
+              <div class="media-shield" aria-hidden="true"></div>
+            </div>
+            <div class="card-content">
+              <h3>Bird Skull</h3>
+              <span class="card-tools">Fine Art Still Life</span>
+              <p>Bird skull and warm carnation petals mirrored across dark obsidian glass.</p>
+            </div>
+          </a>
+        </div>
+        <div class="series-footer-links">
+          <span class="series-links-label">Photography Series:</span>
+          <a href="photography.html#memento-mori" class="current">01 Memento Mori (05) &rarr;</a>
+          <a href="photography.html#southern-gothic">02 Southern Gothic (11) &rarr;</a>
+        </div>
       </div>
-      <div class="grid">
-        <a href="photography.html#southern-gothic" class="card" style="text-decoration: none;">
-          <div class="card-preview photo-frame protected-media">
-            <span class="card-badge">Southern Gothic</span>
-            <img src="images/photography/southern-gothic-01.webp" alt="Nissa" draggable="false" loading="lazy">
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
-          <div class="card-content">
-            <h3>Nissa</h3>
-            <span class="card-tools">Monochrome</span>
-            <p>Cattle sheltered inside a collapsing homestead under dark sweeping clouds.</p>
-          </div>
-        </a>
-        <a href="photography.html#southern-gothic" class="card" style="text-decoration: none;">
-          <div class="card-preview photo-frame protected-media">
-            <span class="card-badge">Southern Gothic</span>
-            <img src="images/photography/southern-gothic-04.webp" alt="One Way" draggable="false" loading="lazy">
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
-          <div class="card-content">
-            <h3>One Way</h3>
-            <span class="card-tools">Monochrome</span>
-            <p>Cat mask hanging beneath a One Way sign against a fogged horizon.</p>
-          </div>
-        </a>
-        <a href="photography.html#southern-gothic" class="card" style="text-decoration: none;">
-          <div class="card-preview photo-frame protected-media">
-            <span class="card-badge">Southern Gothic</span>
-            <img src="images/photography/southern-gothic-07.webp" alt="The Old Ice House" draggable="false" loading="lazy">
-            <div class="media-shield" aria-hidden="true"></div>
-          </div>
-          <div class="card-content">
-            <h3>The Old Ice House</h3>
-            <span class="card-tools">Monochrome</span>
-            <p>Full moon suspended between a crumbling storefront and grain elevator.</p>
-          </div>
-        </a>
+
+      <div class="subseries-block" id="home-southern-gothic">
+        <div class="subseries-header">
+          <h3><span class="sub-index">02.2</span>Southern Gothic</h3>
+          <p>Monochrome fine art series (11 works)</p>
+        </div>
+        <div class="grid">
+          <a href="photography.html#southern-gothic" class="card" style="text-decoration: none;">
+            <div class="card-preview photo-frame protected-media">
+              <span class="card-badge">Southern Gothic</span>
+              <img src="images/photography/southern-gothic-01.webp" alt="Nissa" draggable="false" loading="lazy">
+              <div class="media-shield" aria-hidden="true"></div>
+            </div>
+            <div class="card-content">
+              <h3>Nissa</h3>
+              <span class="card-tools">Monochrome</span>
+              <p>Cattle sheltered inside a collapsing homestead under dark sweeping clouds.</p>
+            </div>
+          </a>
+          <a href="photography.html#southern-gothic" class="card" style="text-decoration: none;">
+            <div class="card-preview photo-frame protected-media">
+              <span class="card-badge">Southern Gothic</span>
+              <img src="images/photography/southern-gothic-04.webp" alt="One Way" draggable="false" loading="lazy">
+              <div class="media-shield" aria-hidden="true"></div>
+            </div>
+            <div class="card-content">
+              <h3>One Way</h3>
+              <span class="card-tools">Monochrome</span>
+              <p>Cat mask hanging beneath a One Way sign against a fogged horizon.</p>
+            </div>
+          </a>
+          <a href="photography.html#southern-gothic" class="card" style="text-decoration: none;">
+            <div class="card-preview photo-frame protected-media">
+              <span class="card-badge">Southern Gothic</span>
+              <img src="images/photography/southern-gothic-07.webp" alt="The Old Ice House" draggable="false" loading="lazy">
+              <div class="media-shield" aria-hidden="true"></div>
+            </div>
+            <div class="card-content">
+              <h3>The Old Ice House</h3>
+              <span class="card-tools">Monochrome</span>
+              <p>Full moon suspended between a crumbling storefront and grain elevator.</p>
+            </div>
+          </a>
+        </div>
+        <div class="series-footer-links">
+          <span class="series-links-label">Photography Series:</span>
+          <a href="photography.html#memento-mori">01 Memento Mori (05) &rarr;</a>
+          <a href="photography.html#southern-gothic" class="current">02 Southern Gothic (11) &rarr;</a>
+        </div>
       </div>
     </section>
 
     <section class="gallery-section" id="featured-design" style="border-top: 1px solid var(--bha-border-subtle); padding-top: 4.5rem;">
       <div class="section-header">
-        <span class="section-index">04</span>
+        <span class="section-index">03</span>
         <h2>Featured Design Highlights</h2>
         <p>A quick glimpse from the latest portfolio edition. Visit the full <a href="design.html" style="color: var(--bha-accent-crimson); text-decoration: none;">Graphic Design page</a> for all 6 pieces with project details.</p>
       </div>
@@ -246,7 +264,7 @@
 
     <section class="gallery-section about-section" id="about">
       <div class="section-header">
-        <span class="section-index">05</span>
+        <span class="section-index">04</span>
         <h2>About the Studio</h2>
         <p>Black Heart Arts is the independent creative studio of Shannon Steel, combining professional fine art and narrative photography with formal training in graphic design, editorial layout, typography, and digital illustration.</p>
       </div>

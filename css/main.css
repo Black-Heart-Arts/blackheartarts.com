@@ -403,25 +403,144 @@ section.page-hero {
   display: none;
 }
 
-/* Hairline Swiss Marquee / Ticker Strip */
+/* Hairline Swiss Live Index Strip */
 .index-strip {
   border-bottom: 1px solid var(--bha-border-subtle);
   background: var(--bha-bg-secondary);
-  padding: 0.75rem 2.5rem;
+  padding: 0 2.5rem;
   max-width: 1440px;
   margin: 0 auto;
   width: 100%;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 0.25rem 1.5rem;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--bha-text-muted);
 }
-.index-strip span strong { color: var(--bha-text-heading); }
+.index-strip a {
+  color: var(--bha-text-muted);
+  text-decoration: none;
+  padding: 0.85rem 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-bottom: 2px solid transparent;
+  transition: color var(--bha-transition), border-color var(--bha-transition);
+}
+.index-strip a strong {
+  color: var(--bha-text-heading);
+  transition: color var(--bha-transition);
+}
+.index-strip a:hover,
+.index-strip a:focus-visible {
+  color: var(--bha-text-heading);
+  border-bottom-color: var(--bha-accent-crimson);
+  outline: none;
+}
+.index-strip a:hover strong,
+.index-strip a:focus-visible strong {
+  color: var(--bha-accent-crimson);
+}
+
+/* Sub-links under Photography portal and series blocks */
+.portal-card-top {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.portal-title-link {
+  text-decoration: none;
+  color: inherit;
+}
+.portal-title-link:hover h3 { color: var(--bha-accent-crimson); }
+
+.portal-sublinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  margin-top: 0.85rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--bha-border-subtle);
+}
+.portal-sublinks a {
+  color: var(--bha-accent-crimson);
+  text-decoration: none;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: color var(--bha-transition);
+}
+.portal-sublinks a:hover { color: var(--bha-text-heading); }
+
+.subseries-block {
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--bha-border-subtle);
+}
+.subseries-block:first-of-type {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+.subseries-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.subseries-header h3 {
+  font-family: var(--bha-font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  color: var(--bha-text-heading);
+}
+.subseries-header h3 .sub-index {
+  color: var(--bha-accent-crimson);
+  margin-right: 0.65rem;
+}
+.subseries-header p {
+  color: var(--bha-text-muted);
+  font-size: 0.88rem;
+  font-weight: 300;
+}
+
+.series-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.75rem;
+  margin-top: 1.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--bha-border-subtle);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.series-footer-links .series-links-label {
+  color: var(--bha-text-muted);
+}
+.series-footer-links a {
+  color: var(--bha-text-heading);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+  transition: color var(--bha-transition), border-color var(--bha-transition);
+}
+.series-footer-links a:hover,
+.series-footer-links a.current {
+  color: var(--bha-accent-crimson);
+  border-bottom-color: var(--bha-accent-crimson);
+}
 
 /* Home Portfolio Portals (crisp hairline grid) */
 .portal-grid {

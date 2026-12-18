@@ -26,11 +26,8 @@
     <a href="index.html" class="brand-logo">BLACK HEART <span>ARTS</span></a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <nav class="nav-links">
-      <a href="index.html">Home</a>
       <a href="photography.html" class="active">Photography</a>
       <a href="design.html">Graphic Design</a>
-      <a href="index.html#about">About</a>
-      <a href="#contact" class="btn-primary btn-sm">Inquire</a>
     </nav>
   </header>
 
@@ -45,17 +42,16 @@
       <h1>Photography <span class="outline-word">Portfolio</span></h1>
       <p>Atmospheric fine art still life, monochrome Southern Gothic studies, and narrative imagery crafted with an eye for light, shadow, and tonal storytelling.</p>
       <div class="btn-group">
-        <a href="#memento-mori" class="btn-primary">01 Memento Mori</a>
-        <a href="#southern-gothic" class="btn-secondary">02 Southern Gothic</a>
+        <a href="#memento-mori" class="btn-primary">Photography</a>
         <a href="design.html" class="btn-secondary">Graphic Design</a>
       </div>
       <p class="protection-note">&copy; Black Heart Arts &bull; All photographs are protected for viewing only and may not be downloaded or reproduced.</p>
     </section>
 
-    <div class="index-strip">
-      <span><strong>01</strong> Memento Mori (05 Works)</span>
-      <span><strong>02</strong> Southern Gothic (11 Works)</span>
-      <span><strong>03</strong> Bookings &amp; Prints</span>
+    <div class="index-strip" role="navigation" aria-label="Photography series">
+      <a href="#memento-mori"><strong>01</strong> Memento Mori (05 Works)</a>
+      <a href="#southern-gothic"><strong>02</strong> Southern Gothic (11 Works)</a>
+      <a href="#bookings"><strong>03</strong> Bookings &amp; Prints</a>
     </div>
 
     <section class="gallery-section" id="memento-mori">
@@ -166,6 +162,11 @@
             <p>Close detail study of deer cranial texture, deep plum petals, and butterfly wings.</p>
           </div>
         </article>
+      </div>
+      <div class="series-footer-links">
+        <span class="series-links-label">Photography Series:</span>
+        <a href="#memento-mori" class="current">01 Memento Mori (05)</a>
+        <a href="#southern-gothic">02 Southern Gothic (11) &rarr;</a>
       </div>
     </section>
 
@@ -398,9 +399,14 @@
           </div>
         </article>
       </div>
+      <div class="series-footer-links">
+        <span class="series-links-label">Photography Series:</span>
+        <a href="#memento-mori">01 Memento Mori (05) &rarr;</a>
+        <a href="#southern-gothic" class="current">02 Southern Gothic (11)</a>
+      </div>
     </section>
 
-    <section class="gallery-section about-section">
+    <section class="gallery-section about-section" id="bookings">
       <div class="section-header">
         <span class="section-index">03</span>
         <h2>Bookings &amp; Prints</h2>
