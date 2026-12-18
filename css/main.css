@@ -403,49 +403,6 @@ section.page-hero {
   display: none;
 }
 
-/* Hairline Swiss Live Index Strip */
-.index-strip {
-  border-bottom: 1px solid var(--bha-border-subtle);
-  background: var(--bha-bg-secondary);
-  padding: 0 2.5rem;
-  max-width: 1440px;
-  margin: 0 auto;
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.5rem;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--bha-text-muted);
-}
-.index-strip a {
-  color: var(--bha-text-muted);
-  text-decoration: none;
-  padding: 0.85rem 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  border-bottom: 2px solid transparent;
-  transition: color var(--bha-transition), border-color var(--bha-transition);
-}
-.index-strip a strong {
-  color: var(--bha-text-heading);
-  transition: color var(--bha-transition);
-}
-.index-strip a:hover,
-.index-strip a:focus-visible {
-  color: var(--bha-text-heading);
-  border-bottom-color: var(--bha-accent-crimson);
-  outline: none;
-}
-.index-strip a:hover strong,
-.index-strip a:focus-visible strong {
-  color: var(--bha-accent-crimson);
-}
-
 /* Sub-links under Photography portal and series blocks */
 .portal-card-top {
   text-decoration: none;
@@ -983,7 +940,7 @@ footer a:hover { color: var(--bha-accent-crimson); }
 
 /* Print Protection */
 @media print {
-  header, main, footer, .modal, .protection-toast, .index-strip { display: none !important; }
+  header, main, footer, .modal, .protection-toast { display: none !important; }
   body {
     display: flex !important;
     align-items: center;
@@ -1033,7 +990,6 @@ footer a:hover { color: var(--bha-accent-crimson); }
   section.page-hero,
   .gallery-section,
   footer { padding-left: 1.25rem; padding-right: 1.25rem; }
-  .index-strip { padding-left: 1.25rem; padding-right: 1.25rem; }
   .section-header { grid-template-columns: 1fr; row-gap: 0.5rem; }
   .section-index { grid-row: auto; }
   .section-header .hero-tag,

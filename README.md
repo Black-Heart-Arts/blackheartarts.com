@@ -4,7 +4,7 @@ Official website and curated portfolios for **[Black Heart Arts](https://blackhe
 
 ## Site Structure
 
-- **`index.html`**: Studio home page with architectural Swiss Helvetica layout, index strip, portfolio portals, and featured highlights.
+- **`index.html`**: Studio home page with architectural Swiss Helvetica layout, portfolio portals, and featured highlights.
 - **`photography.html`**:
   - **01 Memento Mori** (5 works): *Deer Skull*, *Bird Skull*, *Wolf Skull*, *Wolf Skull II*, *Deer Skull II*.
   - **02 Southern Gothic** (11 monochrome works): *Nissa*, *Another Voice*, *Pottsboro*, *One Way*, *Ms. Peregrine*, *The Old Ice House*, *Tishomingo*, *Tarantula with Converse*, *A Brief Encounter*, *Magnolia*, *A Southern Covid Easter*.
@@ -30,6 +30,6 @@ Pushes to `main` automatically verify and sync site files to Azure Callisto VM v
 
 ## Contact
 
-- **Email**: [shannon@blackheartarts.com](mailto:shannon@blackheartarts.com)
+- **Email**: [contact@blackheartarts.com](mailto:contact@blackheartarts.com)
 - **Instagram**: [@shannonsteel.art](https://www.instagram.com/shannonsteel.art/)
 - **Website**: [https://blackheartarts.com](https://blackheartarts.com)
